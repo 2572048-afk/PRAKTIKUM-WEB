@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+};
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #fff8f2;
+    color: #333;
+    line-height: 1.6;
+};
+
+.navbar{ 
+    background-color: white;
+    color:  #c0392b;
+    padding: 15px 50px;
+    position: fixed;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:15px 40px
+
+};
+
+
